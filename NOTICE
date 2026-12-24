@@ -1,0 +1,6 @@
+Alemetria: Judgment Aggregation and Structural Stability
+Copyright 2026 Alisa Vladimirovna Blinkova
+
+Mathematical research and its sociological-methodological programme are credited to Alisa Vladimirovna Blinkova. Generative AI was used for mathematical proof development, formalization in Lean, computational and machine verification, and technical preparation. See README.md for the author contribution and the scope of the study.
+
+This source distribution includes files from the previously published Alemetria trade-volume spectrum formalization at commit f94c3028a214a449de1d11dd80ab08c23aa67704, licensed Apache-2.0. Their original license, notices, provenance and exact source hashes are retained in GAPS_UPSTREAM_LICENSE, GAPS_UPSTREAM_NOTICE and GAPS_UPSTREAM.md. Citations to scientific publications do not license their texts. The author's unpublished manuscript is not part of this source distribution.

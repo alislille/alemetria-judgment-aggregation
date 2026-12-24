@@ -1,0 +1,24 @@
+{
+  "challenge_module": "MiyashitaChallenge",
+  "solution_module": "MiyashitaSolution",
+  "theorem_names": [
+    "Miyashita.bounds",
+    "Miyashita.lower_attained",
+    "Miyashita.upper_attained",
+    "Miyashita.exact_range",
+    "Miyashita.full_exact_range",
+    "Miyashita.direct_exact_range",
+    "Miyashita.vote_self_dual",
+    "Miyashita.stable_iff_dominant",
+    "Miyashita.no_dominant_both",
+    "Miyashita.range_difference_iff_stability_difference",
+    "Miyashita.reverse_realization",
+    "Miyashita.spectrum_equivalence",
+    "Miyashita.gaps_unconditional"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

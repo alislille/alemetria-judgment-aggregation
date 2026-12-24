@@ -1,0 +1,7 @@
+Alemetria research programme
+Copyright 2026 Alisa Vladimirovna Blinkova
+
+The original Lean source code and accompanying verification tooling distributed in this repository are licensed under the Apache License, Version 2.0.
+The associated mathematical preprint and the unpublished Alemetria research corpus are not distributed or licensed by this repository.
+Lean, Mathlib and the pinned external packages are independent upstream dependencies governed by their own licenses.
+Mathematical research: A. V. Blinkova. Lean formalization developed with AI assistance.

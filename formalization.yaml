@@ -1,0 +1,112 @@
+version: v0.4
+project:
+  name: 'Alemetria: Judgment Aggregation and Structural Stability'
+  description: In the conception of sociological measurement proposed by [Yu. N. Tolstova (2018, pp. 39–40)](https://socis.isras.ru/files/File/2018/2018_12/Tolstova.pdf#page=1),
+    mathematical models are intended to reflect the researcher's theoretical understanding of social reality.
+    In examining this conception, [N. S. Babich (2026, pp. 189–190)](https://www.soc4m.ru/index.php/soc4m/article/download/SCPQYW/9523#page=9)
+    characterizes measurement as modelling observation and emphasizes the dependence of analytical conclusions
+    on the underlying model. Developing this methodological perspective, the author distinguishes measurement
+    accuracy from the sufficiency of available data to justify a research conclusion. Even when individual
+    responses are recorded without error, aggregate distributions may obscure information about combinations
+    of judgments held by individual participants. This problem is investigated through judgment aggregation
+    theory, which examines the transition from individual to collective judgments on logically interconnected
+    propositions ([C. List and P. Pettit, 2002, § 1, p. 90](https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/Aggregating_EconomicsandPhilosophy_2002.pdf#page=2)).
+    One mathematical formulation of the open question posed by [M. Miyashita (2026, § 5.3)](https://link.springer.com/article/10.1007/s00355-026-01659-5#:~:text=Extension%20to%20propositions%20with%20negation)
+    is resolved within a semantic model permitting both a proposition and its negation to occur in the
+    same expression. Sharp bounds on collective evaluations and their exact set of attainable values are
+    established. A necessary and sufficient condition is proved for the stability of collective judgments,
+    understood as invariance of the outcome under admissible logically equivalent aggregation procedures.
+    For a logically nontrivial conclusion, binary individual judgments, an odd number of participants
+    and a strict majority rule, stability holds if and only if more than half of the participants share
+    the same complete judgment set. When the common odd group size can vary, the spectrum of combinatorial
+    trade volumes coincides with the spectrum of residual volumes of differences between groups with identical
+    marginal distributions through a specified order (response distributions over individual variables
+    and subsets of variables up to that order) but differing stability of collective judgments. Residual
+    volume counts the records remaining on each side after cancellation of identical complete judgment
+    sets with multiplicities. Applying the previously published result on gaps in the volume spectrum
+    of combinatorial trades with repeated blocks ([A. V. Blinkova, 2026, Section 3, Theorem 1](https://doi.org/10.5281/zenodo.25166650))
+    establishes restrictions on small volumes of such differences. These findings delimit the justification
+    of inferences about the stability of collective judgments when information about the structure of
+    individual responses is incomplete. The mathematical proofs have been formalized and machine-checked
+    in Lean.
+  authors:
+  - Alisa Vladimirovna Blinkova
+  responsible_maintainers:
+  - Alisa Vladimirovna Blinkova
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+sources:
+- title: Agenda manipulation under doctrinal paradox
+  type: paper
+  authors:
+  - Masaki Miyashita
+  doi: 10.1007/s00355-026-01659-5
+  relationship: adapts
+  note: Section 5.3 poses the mixed-polarity extension. The present formalization develops its own explicitly
+    specified event-semantics version; it does not assert equivalence to the original syntactic agenda
+    class or solve every variant.
+- title: Проблематика социологического измерения в теоретическом наследии Ю. Н. Толстовой
+  type: paper
+  authors:
+  - Nikolai Sergeevich Babich
+  doi: 10.19181/4m.2026.35.2.6
+  relationship: background
+- title: О гипотезе о пробелах в спектре объёмов комбинаторных обменов с повторяющимися блоками
+  type: paper
+  authors:
+  - Alisa Vladimirovna Blinkova
+  doi: 10.5281/zenodo.25166650
+  relationship: other
+  note: 'Direct mathematical dependency: the selected small-volume restriction is deduced from the published
+    theorem on trades with repeated blocks; the source theorem is reused as a proved result, not claimed
+    as a new independent proof in this development.'
+- title: On the gaps of the spectrum of volumes of trades
+  type: paper
+  authors:
+  - Denis S. Krotov
+  doi: 10.1002/jcd.21592
+  relationship: background
+- title: On the Volumes and Affine Types of Trades
+  type: paper
+  authors:
+  - Ebrahim Ghorbani
+  - Sara Kamali
+  - Gholamreza B. Khosrovshahi
+  - Denis S. Krotov
+  doi: 10.37236/8367
+  relationship: background
+- title: Соотнесение теоретического и эмпирического знания при использовании математических методов в
+    социологическом исследовании
+  type: paper
+  authors:
+  - Ю. Н. Толстова
+  doi: 10.31857/S013216250003164-3
+  relationship: background
+- title: 'Aggregating Sets of Judgments: An Impossibility Result'
+  type: paper
+  authors:
+  - Christian List
+  - Philip Pettit
+  doi: 10.1017/S0266267102001098
+  relationship: background
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Within her independent research project Alemetria, Alisa Vladimirovna Blinkova formulated the research problem, defined the scientific question and directed the investigation, including its sociological interpretation. Generative AI assisted with mathematical proof development, formalization and verification in Lean.
+review:
+  status: agent-reviewed
+  notes: Independent AI reviewer checked mathematical scope and 13 exact target types, separately reproduced
+    the 10 own source modules using pinned upstream objects, and audited 62 declarations. A clean local
+    Lake build of all 41 project sources with 9 pinned cached external dependencies, a fresh Lean kernel
+    replay and an audit of all 62 named declarations each returned exit 0 on 2026-12-24. The local sandboxed
+    Comparator could not start because bubblewrap could not create /root in the read-only local environment;
+    no Comparator verdict was obtained. Official Palomar preflight and human peer review are not claimed.
+related_formalizations:
+- id: https://github.com/alislille/alemetria-trade-volume-gaps/tree/f94c3028a214a449de1d11dd80ab08c23aa67704
+  relationship: builds-on
+  note: The transitive source import closure of RMFinish is reused verbatim at this exact commit; GAPS_UPSTREAM.md
+    records hashes. The present development adds a machine-checked application to collective judgment
+    stability.

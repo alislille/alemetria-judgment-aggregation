@@ -1,0 +1,131 @@
+name = "miyashita_extension"
+version = "0.1.0"
+defaultTargets = ["MiyashitaChallenge", "MiyashitaSolution", "Audit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Affine"
+
+[[lean_lib]]
+name = "CubeCore"
+
+[[lean_lib]]
+name = "Gaps"
+
+[[lean_lib]]
+name = "GapsBinary"
+
+[[lean_lib]]
+name = "GapsReduction"
+
+[[lean_lib]]
+name = "KTBridge"
+
+[[lean_lib]]
+name = "KTCoordinates"
+
+[[lean_lib]]
+name = "KTMinimum"
+
+[[lean_lib]]
+name = "KTSharp"
+
+[[lean_lib]]
+name = "KasamiTokuraBase"
+
+[[lean_lib]]
+name = "KasamiTokuraDef"
+
+[[lean_lib]]
+name = "MainTheorem"
+
+[[lean_lib]]
+name = "MinimalW"
+
+[[lean_lib]]
+name = "Minimum"
+
+[[lean_lib]]
+name = "Period"
+
+[[lean_lib]]
+name = "PeriodDivisibility"
+
+[[lean_lib]]
+name = "RMFinish"
+
+[[lean_lib]]
+name = "RMFlat"
+
+[[lean_lib]]
+name = "RMFull"
+
+[[lean_lib]]
+name = "RMGap"
+
+[[lean_lib]]
+name = "RMGeometry"
+
+[[lean_lib]]
+name = "RMIncidence"
+
+[[lean_lib]]
+name = "RMLift"
+
+[[lean_lib]]
+name = "RMPairs"
+
+[[lean_lib]]
+name = "RMRestrict"
+
+[[lean_lib]]
+name = "RMTriple"
+
+[[lean_lib]]
+name = "RMWeights"
+
+[[lean_lib]]
+name = "Reachability"
+
+[[lean_lib]]
+name = "ReedMuller"
+
+[[lean_lib]]
+name = "Structure"
+
+[[lean_lib]]
+name = "Miyashita"
+
+[[lean_lib]]
+name = "Negation"
+
+[[lean_lib]]
+name = "Majority"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Example"
+
+[[lean_lib]]
+name = "GapsLink"
+
+[[lean_lib]]
+name = "MiyashitaGapsComposition"
+
+[[lean_lib]]
+name = "AllMiyashita"
+
+[[lean_lib]]
+name = "MiyashitaChallenge"
+
+[[lean_lib]]
+name = "MiyashitaSolution"
+
+[[lean_lib]]
+name = "Audit"

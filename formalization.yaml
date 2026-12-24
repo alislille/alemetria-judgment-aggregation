@@ -1,34 +1,36 @@
 version: v0.4
 project:
   name: 'Alemetria: Judgment Aggregation and Structural Stability'
-  description: In the conception of sociological measurement proposed by [Yu. N. Tolstova (2018, pp. 39–40)](https://socis.isras.ru/files/File/2018/2018_12/Tolstova.pdf#page=1),
-    mathematical models are intended to reflect the researcher's theoretical understanding of social reality.
-    In examining this conception, [N. S. Babich (2026, pp. 189–190)](https://www.soc4m.ru/index.php/soc4m/article/download/SCPQYW/9523#page=9)
-    characterizes measurement as modelling observation and emphasizes the dependence of analytical conclusions
-    on the underlying model. Developing this methodological perspective, the author distinguishes measurement
-    accuracy from the sufficiency of available data to justify a research conclusion. Even when individual
-    responses are recorded without error, aggregate distributions may obscure information about combinations
-    of judgments held by individual participants. This problem is investigated through judgment aggregation
-    theory, which examines the transition from individual to collective judgments on logically interconnected
-    propositions ([C. List and P. Pettit, 2002, § 1, p. 90](https://ppettit.scholar.princeton.edu/sites/g/files/toruqf7426/files/documents/Aggregating_EconomicsandPhilosophy_2002.pdf#page=2)).
-    One mathematical formulation of the open question posed by [M. Miyashita (2026, § 5.3)](https://link.springer.com/article/10.1007/s00355-026-01659-5#:~:text=Extension%20to%20propositions%20with%20negation)
-    is resolved within a semantic model permitting both a proposition and its negation to occur in the
-    same expression. Sharp bounds on collective evaluations and their exact set of attainable values are
-    established. A necessary and sufficient condition is proved for the stability of collective judgments,
-    understood as invariance of the outcome under admissible logically equivalent aggregation procedures.
-    For a logically nontrivial conclusion, binary individual judgments, an odd number of participants
-    and a strict majority rule, stability holds if and only if more than half of the participants share
-    the same complete judgment set. When the common odd group size can vary, the spectrum of combinatorial
-    trade volumes coincides with the spectrum of residual volumes of differences between groups with identical
-    marginal distributions through a specified order (response distributions over individual variables
-    and subsets of variables up to that order) but differing stability of collective judgments. Residual
-    volume counts the records remaining on each side after cancellation of identical complete judgment
-    sets with multiplicities. Applying the previously published result on gaps in the volume spectrum
-    of combinatorial trades with repeated blocks ([A. V. Blinkova, 2026, Section 3, Theorem 1](https://doi.org/10.5281/zenodo.25166650))
-    establishes restrictions on small volumes of such differences. These findings delimit the justification
-    of inferences about the stability of collective judgments when information about the structure of
-    individual responses is incomplete. The mathematical proofs have been formalized and machine-checked
-    in Lean.
+  description: |-
+    In the conception of sociological measurement developed by [Yu. N. Tolstova (2018, pp. 39–40)](https://socis.isras.ru/files/File/2018/2018_12/Tolstova.pdf#page=1), mathematical modelling is regarded as a means of relating theoretical and empirical knowledge. In examining this conception, [N. S. Babich (2026, pp. 189–190)](https://www.soc4m.ru/index.php/soc4m/article/download/SCPQYW/9523#page=9) characterizes measurement as modelling observation. Developing this methodological perspective, the author distinguishes measurement accuracy from the sufficiency of available data to justify a research conclusion. Even when individual responses are recorded without error, the transition to aggregate distributions may obscure information about combinations of judgments held by individual participants.
+
+    This problem is investigated through judgment aggregation theory ([C. List and P. Pettit, 2002](https://doi.org/10.1017/S0266267102001098)). A solution is established for one mathematical formulation of the open question posed by [M. Miyashita (2026, § 5.3)](https://doi.org/10.1007/s00355-026-01659-5), concerning the dependence of collective judgments on aggregation procedures when both a proposition and its negation occur.
+
+    Let $W$ be a finite set of possible complete individual judgment combinations, and let $F\subsetneq W$ be the nonempty set of combinations satisfying the conclusion under consideration. Let $A$ and $D$ denote monotone direct and dual collective event-scoring maps into a bounded linearly ordered scale. Conjunction and disjunction are evaluated by minimum and maximum, respectively.
+
+    The exact lower and upper bounds on collective evaluations are proved to be
+
+    $$L(F)=\max_{w\in F}\min\{A(\{w\}),D(\{w\})\},$$
+
+    $$U(F)=\min_{w\notin F}\max\{A(W\setminus\{w\}),D(W\setminus\{w\})\}.$$
+
+    The exact set of attained evaluations under logically equivalent procedures permitting redundant subexpressions is
+
+    $$[L(F),U(F)]\cap(\operatorname{im}A\cup\operatorname{im}D),$$
+
+    where $\operatorname{im}A$ and $\operatorname{im}D$ are the sets of direct and dual event scores. In the direct-only regime, $D=A$; in the direct-and-dual regime both maps are permitted. Under unrestricted logical negation, the dual score is defined by
+
+    $$D(E)=N(A(W\setminus E)),$$
+
+    where $E$ is the event being evaluated and $N$ is an order-reversing involution, meaning that applying it twice restores the original value.
+
+    In the model permitting arbitrary negation, a necessary and sufficient condition for the stability of collective judgments is established. With classical binary individual judgments, an odd number of participants and a strict majority rule, the outcome for a logically nontrivial conclusion remains invariant under all admissible procedures if and only if more than half of the participants share the same complete judgment set. Otherwise, both opposing outcomes are attainable.
+
+    When the common odd group size can vary, the spectrum of combinatorial trade volumes is proved to coincide with the spectrum of residual volumes of differences between groups with identical joint response distributions through a specified order but differing stability of collective judgments. Residual volume counts the records remaining on each side after cancellation of identical complete judgment sets with multiplicities.
+
+    Applying the previously published result on gaps in the volume spectrum of combinatorial trades with repeated blocks ([A. V. Blinkova, 2026, Section 3, Theorem 1](https://doi.org/10.5281/zenodo.25166650)) establishes restrictions on small volumes of such differences. These results determine formal limits on the justification of inferences about the stability of collective judgments when information about the structure of individual responses is incomplete.
+
+    This research was conducted within the independent Alemetria research project. The author formulated the research problem, determined the scientific direction and developed the sociological interpretation of the results. Generative AI assisted with mathematical proof development, formalization and machine verification in Lean.
   authors:
   - Alisa Vladimirovna Blinkova
   responsible_maintainers:
